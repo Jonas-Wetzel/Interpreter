@@ -34,6 +34,7 @@ public class Test {
 
         Program factorial = new Program(factorialProgram);
         StackMachine StackMachine = new StackMachine();
+        System.out.println("Running factorial(4)");
         StackMachine.evaluate(factorial);
     }
 }

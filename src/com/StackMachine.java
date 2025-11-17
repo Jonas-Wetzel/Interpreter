@@ -37,7 +37,13 @@ public class StackMachine {
         System.out.println("Labels parsed, beginning evaluation");
         while(PC < program.getSize()){
             Instruction instruction = program.getInstruction(PC);
-            //System.out.println("Cur instr: " + instruction);
+            System.out.println("executing: " + instruction);
+            try{
+                Thread.sleep(200);
+            }
+            catch(InterruptedException e){
+
+            }
             instruction.execute(this);
             PC++;
         }

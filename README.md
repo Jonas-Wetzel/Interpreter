@@ -4,4 +4,5 @@ The interpreter uses a main data stack for all values and a call stack to manage
 
 The language supports String and Integer data types.
 
+### Example program calculating factorial(4):
 ![Demo](Factorial.gif)
